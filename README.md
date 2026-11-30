@@ -31,14 +31,14 @@ Based in Tangerang, Indonesia.
 - **Open source:** the Flutter Enterprise Starter Kit has 57 stars.
 
 <p align="center">
-  <img src="assets/teman-bumil.webp" width="32%" alt="Teman Bumil: milestone, home and articles screens" />
-  <img src="assets/bosshire.webp" width="32%" alt="Bosshire: job detail, job list and events screens" />
-  <img src="assets/kitacare.webp" width="32%" alt="KitaCare: pregnancy checkups, pregnancy home and articles screens" />
+  <img src="assets/teman-bumil-v2.webp" width="32%" alt="Teman Bumil: milestone, home and articles screens" />
+  <img src="assets/bosshire-v2.webp" width="32%" alt="Bosshire: job detail, job list and events screens" />
+  <img src="assets/kitacare-v2.webp" width="32%" alt="KitaCare: pregnancy checkups, pregnancy home and articles screens" />
 </p>
 <p align="center">
-  <img src="assets/teman-diabetes.webp" width="32%" alt="Teman Diabetes: records, home and education screens" />
-  <img src="assets/character-lens.webp" width="32%" alt="Character Lens: result, drawing and history screens" />
-  <img src="assets/guesehat.webp" width="32%" alt="GueSehat: health center, home and events screens" />
+  <img src="assets/teman-diabetes-v2.webp" width="32%" alt="Teman Diabetes: records, home and education screens" />
+  <img src="assets/character-lens-v2.webp" width="32%" alt="Character Lens: result, drawing and history screens" />
+  <img src="assets/guesehat-v2.webp" width="32%" alt="GueSehat: health center, home and events screens" />
 </p>
 
 ## What I'm good at
