@@ -15,18 +15,18 @@
   <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-I've been building mobile apps for 8+ years, and Flutter has been my main tool since 2019. I've also shipped native Kotlin and Swift and some React Native, so I can pick whichever fits the job.
+I've been in software for 9+ years, and Flutter has been my main tool since 2019. I've also shipped native Kotlin and Swift and some React Native, so I can pick whichever fits the job.
 
 Based in Tangerang, Indonesia.
 
 ## What I've built and led
 
 - **[Teman Bumil](https://www.nicolin.dev/projects/teman-bumil):** I refactored 70% of its [native Objective-C codebase](https://www.nicolin.dev/projects/teman-bumil-native-legacy), taking crash-free users from 40% to 95-97%, then led the move from two separate native apps (Android and iOS) to one Flutter codebase. It has 1M+ downloads, 150K MAU and 99.5% crash-free sessions. [Google Play](https://play.google.com/store/apps/details?id=com.temanbumil.android) · [App Store](https://apps.apple.com/id/app/teman-bumil-kehamilan-anak/id1298915495)
-- **[Bosshire](https://www.nicolin.dev/projects/bosshire):** I built the job portal from first concept to its May 2025 launch, as the only mobile engineer on an 8-person team. It has 10K+ downloads, 2.5K MAU and a 4.8/5 average rating across both stores. [Google Play](https://play.google.com/store/apps/details?id=co.id.bosshire.jobportal) · [App Store](https://apps.apple.com/id/app/bosshire-job-search-connect/id6744142070)
-- **[KitaCare](https://www.nicolin.dev/projects/kita-care):** As a freelance mobile engineer in 2023-2024, I refactored a legacy codebase into modular Clean Architecture and built most of the core features, including real-time sync between the Mom and Dad accounts, an AI parenting assistant and QRIS payments. [Google Play](https://play.google.com/store/apps/details?id=com.kitakeluarga.app) · [App Store](https://apps.apple.com/id/app/kitacare/id1634620671)
-- **[Teman Diabetes](https://www.nicolin.dev/projects/teman-diabetes):** I contributed to this React Native health app, improving performance and integrating DNurse hardware so blood glucose data syncs without manual entry. [Google Play](https://play.google.com/store/apps/details?id=com.temandiabetes.android) · [App Store](https://apps.apple.com/id/app/teman-diabetes/id1299580913)
+- **[Bosshire](https://www.nicolin.dev/projects/bosshire):** I built the job portal from first concept to its May 2025 launch, as the sole mobile engineer. It has 10K+ downloads, 2.5K MAU and a 4.8/5 average rating across both stores. [Google Play](https://play.google.com/store/apps/details?id=co.id.bosshire.jobportal) · [App Store](https://apps.apple.com/id/app/bosshire-job-search-connect/id6744142070)
+- **[KitaCare](https://www.nicolin.dev/projects/kita-care):** A short freelance project in 2022, in a team of 2 Flutter engineers. I made the architecture decisions, coached the other engineer, built real-time sync between paired parent accounts, and integrated an AI parenting assistant and QRIS payments. [Google Play](https://play.google.com/store/apps/details?id=com.kitakeluarga.app) · [App Store](https://apps.apple.com/id/app/kitacare/id1634620671)
+- **[Teman Diabetes](https://www.nicolin.dev/projects/teman-diabetes):** I worked on this React Native health app, integrating DNurse hardware so blood glucose data syncs without manual entry, and designing secure record sharing between patients, family members and doctors, built with the team. [Google Play](https://play.google.com/store/apps/details?id=com.temandiabetes.android) · [App Store](https://apps.apple.com/id/app/teman-diabetes/id1299580913)
 - **[Character Lens](https://www.nicolin.dev/projects/character-lens):** I built this one solo. It recognizes handwritten Chinese and Japanese characters on-device with ML Kit, looks them up in an offline dictionary of 60,183 characters, and adds a Gemini explanation grounded in the dictionary entry.
-- **[GueSehat](https://www.nicolin.dev/projects/gue-sehat):** I led the team's first production Flutter project in 2019, rebuilding a native Swift iOS app into one Flutter codebase in under 2 months. [Google Play](https://play.google.com/store/apps/details?id=com.guesehat.android) · [App Store](https://apps.apple.com/id/app/guesehat/id1266152551)
+- **[GueSehat](https://www.nicolin.dev/projects/gue-sehat):** The team's first Flutter project. I rebuilt it solo from a native Swift iOS app into one Flutter codebase in under 2 months (late 2019 to early 2020). [Google Play](https://play.google.com/store/apps/details?id=com.guesehat.android) · [App Store](https://apps.apple.com/id/app/guesehat/id1266152551)
 - **Leadership:** I led a squad of 5 mobile engineers, then managed a 24-person product engineering team as Technology Manager.
 - **Open source:** the Flutter Enterprise Starter Kit has 57 stars.
 
@@ -53,7 +53,7 @@ If there is an issue in production and no-one knows what is causing it, I'm very
 
 ## How I like to work
 
-Clean architecture, using BLoC/Cubit or Riverpod, testing business logic and TDD (where appropriate). I document my decisions so that people can understand what I have done. I use Claude Code daily to explore code, plan and review. This increased our release velocity by 30% at Bosshire. I do review any changes made.
+Clean architecture, using BLoC/Cubit or Riverpod, testing business logic and TDD (where appropriate). I document my decisions so that people can understand what I have done. I use Claude Code daily to explore code, plan and review. At Bosshire, it helped us ship releases faster. I do review any changes made.
 
 ## Stack
 
@@ -68,12 +68,12 @@ Clean architecture, using BLoC/Cubit or Riverpod, testing business logic and TDD
 <details>
 <summary><b>Full list</b></summary>
 
-- Daily: Flutter, Dart, BLoC/Cubit, Riverpod, Freezed, GetIt, Dio, Firebase, GitHub Actions, Fastlane
+- Main: Flutter, Dart, BLoC/Cubit, Riverpod, Freezed, GetIt, Dio, Firebase, GitHub Actions, Fastlane
 - Native and cross-platform: Kotlin (Jetpack Compose), Swift (SwiftUI), Java, Objective-C, React Native
 - Data and testing: REST, GraphQL, WebSockets, SQLite, offline caching, flutter_test, bloc_test, mocktail, TDD
 - CI/CD and monitoring: GitHub Actions, Jenkins, Fastlane, Crashlytics, Firebase Analytics, Remote Config
 - AI: LLM integration, Gemini via Firebase AI Logic, ML Kit, Claude Code
-- Also touched: Python, Next.js, React, Go, PostgreSQL
+- Also touched: Next.js, React, Go, PostgreSQL
 
 </details>
 
