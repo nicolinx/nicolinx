@@ -12,7 +12,7 @@
 <p align="center">
   <a href="mailto:nicolin.work@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://www.linkedin.com/in/nicodemus-lin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 I've been in software for 9+ years, and Flutter has been my main tool since 2019. I've also shipped native Kotlin and Swift and some React Native, so I can pick whichever fits the job.
@@ -117,9 +117,9 @@ Send me a short message about your project (or team in need of a senior mobile e
 
 <p align="center">
   <a href="mailto:nicolin.work@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.nicolin.dev/freelance"><img src="https://img.shields.io/badge/Freelance-0175C2?style=for-the-badge" alt="Freelance work and how I work with clients" /></a>
+  <a href="https://www.nicolin.dev/freelance"><img src="https://img.shields.io/badge/Hire_me-2EA44F?style=for-the-badge" alt="Hire me for Flutter freelance work" /></a>
   <a href="https://www.linkedin.com/in/nicodemus-lin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 </p>
 
 My hours (UTC+7) overlap well with Singapore, Malaysia, Australia and Europe, and I'm happy to work a few evening hours for US teams.
