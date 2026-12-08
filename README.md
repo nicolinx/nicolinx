@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open_to_remote_%26_freelance-2EA44F?style=flat-square" alt="Open to remote and freelance" />
+  <a href="https://www.nicolin.dev/freelance"><img src="https://img.shields.io/badge/Status-Open_to_remote_%26_freelance-2EA44F?style=flat-square" alt="Open to remote and freelance" /></a>
   <img src="https://img.shields.io/badge/Timezone-UTC%2B7-555555?style=flat-square" alt="UTC+7" />
 </p>
 
@@ -117,6 +117,7 @@ Send me a short message about your project (or team in need of a senior mobile e
 
 <p align="center">
   <a href="mailto:nicolin.work@gmail.com"><img src="https://img.shields.io/badge/Email_me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://www.nicolin.dev/freelance"><img src="https://img.shields.io/badge/Freelance-0175C2?style=for-the-badge" alt="Freelance work and how I work with clients" /></a>
   <a href="https://www.linkedin.com/in/nicodemus-lin/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 </p>
