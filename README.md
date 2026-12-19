@@ -15,7 +15,7 @@
   <a href="https://nicolin.dev"><img src="https://img.shields.io/badge/Portfolio-4F46E5?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
 </p>
 
-I've been in software for 9+ years, and Flutter has been my main tool since 2019. I've also shipped native Kotlin and Swift and some React Native, so I can pick whichever fits the job.
+I've been in software for 9+ years, and Flutter has been my main tool since 2019. I've also shipped native Kotlin (see [Shelf](https://github.com/nicolinx/shelf-android-compose), a Compose app) and Swift and some React Native, so I can pick whichever fits the job.
 
 Based in Tangerang, Indonesia.
 
@@ -100,6 +100,27 @@ Draw a Chinese or Japanese character with your finger and look it up. Handwritin
 <p align="center">
   <img src="https://raw.githubusercontent.com/nicolinx/character-lens/main/docs/images/demo.gif" width="250" alt="Character Lens demo: drawing 山, the dictionary card appears first, then the AI card fills in" />
 </p>
+
+### [Shelf](https://github.com/nicolinx/shelf-android-compose)
+
+A native Android book tracker, built to show the same architecture habits outside Flutter. Search Open Library, save books to a personal shelf and track reading status. Room is the single source of truth, so the shelf and cached book details work offline, and the network only refreshes them. Search runs through Paging 3. 60 tests (44 unit, 16 instrumented), CI with ktlint and detekt, R8 on release, and a Room migration with exported schemas. [Download the APK](https://github.com/nicolinx/shelf-android-compose/releases/latest).
+
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
+![Hilt](https://img.shields.io/badge/Hilt-DI-0175C2?style=flat-square)
+![Room](https://img.shields.io/badge/Room-offline--first-3DDC84?style=flat-square&logo=android&logoColor=white)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/nicolinx/shelf-android-compose/main/docs/demo-offline.gif" width="250" alt="Shelf demo: a cached book detail opens in airplane mode" />
+</p>
+
+Same architecture, two stacks:
+
+| | Flutter Starter Kit | Shelf (Android) |
+|---|---|---|
+| State | Cubit | ViewModel + StateFlow |
+| DI | get_it | Hilt |
+| Local data | Hive | Room |
+| Network | Dio | Retrofit |
 
 ### [flutter-ai-workflow](https://github.com/nicolinx/flutter-ai-workflow)
 
